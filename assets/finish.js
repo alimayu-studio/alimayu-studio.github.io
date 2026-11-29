@@ -14,7 +14,7 @@
     onView(img, function () { img.classList.add('written'); });
   });
 
-  // Figures count up from zero when they come into view: "$25M", "68%", "15", "200+".
+  // Figures count up from zero when they come into view: "$25M", "89%", "15", "200+".
   document.querySelectorAll('.stats b, [data-count]').forEach(function (el) {
     var txt = el.textContent, m = txt.match(/^(\D*)(\d[\d,]*)(.*)$/);
     if (!m || reduce || el.closest('[data-seat-count]')) return;
