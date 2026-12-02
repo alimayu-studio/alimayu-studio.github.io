@@ -459,6 +459,7 @@ body.track-navy .p-hero h1::after { background: linear-gradient(90deg, var(--nav
 /* Field Notes: one color per initiative, kept to the edge and the label */
 .fn-card[data-cat="postmoon"], body.fn-postmoon { --fn: #A4533F; }
 .fn-card[data-cat="civic"], body.fn-civic { --fn: var(--navy); }
+.fn-card[data-cat="governance"], body.fn-governance { --fn: #5B3A5E; }
 .fn-card[data-cat="datacenter"], body.fn-datacenter { --fn: var(--teal); }
 .fn-card[data-cat="faaith"], body.fn-faaith { --fn: var(--teal-deep); }
 .fn-card[data-cat="medicine"], body.fn-medicine { --fn: #8A6A38; }
@@ -468,6 +469,7 @@ body.track-navy .p-hero h1::after { background: linear-gradient(90deg, var(--nav
 .fn-list .fn-card .fn-tag { color: var(--fn, var(--teal)); }
 .fn-filter button[data-filter="postmoon"] { --fn: #A4533F; }
 .fn-filter button[data-filter="civic"] { --fn: var(--navy); }
+.fn-filter button[data-filter="governance"] { --fn: #5B3A5E; }
 .fn-filter button[data-filter="datacenter"] { --fn: var(--teal); }
 .fn-filter button[data-filter="faaith"] { --fn: var(--teal-deep); }
 .fn-filter button[data-filter="medicine"] { --fn: #8A6A38; }
