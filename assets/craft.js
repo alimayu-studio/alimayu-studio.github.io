@@ -168,7 +168,7 @@ document.documentElement.classList.add('js');
       } else {
         track.style.transform = 'translateX(' + (-cur * 100) + '%)';
         visible.push(track.children[cur]);
-        count.textContent = 'Page ' + (cur + 1) + ' of ' + n;
+        count.textContent = cur === 0 && /cover/.test(pages[0].className) ? 'Cover' : cur === n - 1 && /cover/.test(pages[n - 1].className) ? 'Back cover' : 'Page ' + (cur + 1) + ' of ' + n;
         prev.disabled = cur === 0; next.disabled = cur === n - 1;
       }
       $$('.face', stage).forEach(function (f) { var on = visible.indexOf(f) > -1; f.inert = !on; f.setAttribute('aria-hidden', on ? 'false' : 'true'); });
@@ -252,7 +252,7 @@ document.documentElement.classList.add('js');
     ];
     var ROMAN = ['i', 'ii', 'iii', 'iv', 'v', 'vi'];
     function span(r) { return r[2] === 0 ? r[1] + ' to now' : r[1] === r[2] ? String(r[1]) : r[1] + ' to ' + r[2]; }
-    var html = '<div class="bp ledger-cover"><img src="alimayu-seal.png" alt=""><p class="lc-kicker">The record</p><h3>The Ledger</h3><p class="lc-sub">Every seat at every table, 2006 to now</p><p class="lc-hint">Turn the page</p></div>';
+    var html = '<div class="bp ledger-cover"><p class="lc-kicker">The record</p><h3>The Ledger</h3><p class="lc-sub">Every seat at every table, 2006 to now</p><p class="lc-hint">Turn the page</p></div>';
     ERAS.forEach(function (e, k) {
       var rows = R.filter(function (r) { return r[1] >= e[0] && r[1] <= e[1]; });
       html += '<div class="bp ledger-page"><p class="lp-era"><span>' + ROMAN[k] + '.</span> ' + e[0] + (e[1] !== e[0] ? '&ndash;' + e[1] : '') + '</p><h4>' + e[2] + '</h4><ol>';
@@ -261,7 +261,7 @@ document.documentElement.classList.add('js');
       });
       html += '</ol></div>';
     });
-    html += '<div class="bp ledger-cover back-cover"><img src="alimayu-seal.png" alt=""><p class="lc-sub">Still writing</p></div>';
+    html += '<div class="bp ledger-cover back-cover"><p class="lc-sub">Still writing</p></div>';
     host.innerHTML = html;
     Book(host);
     var sw = document.getElementById('d-sw'), dt = document.getElementById('d-title'), dd = document.getElementById('d-text');
