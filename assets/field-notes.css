@@ -39,3 +39,16 @@
 .fn-bio p { font-size: 16px !important; color: #4A4F63 !important; margin: 0; }
 .fn-back { display: inline-block; margin-top: 34px; font-weight: 600; color: var(--teal); }
 .fn-callout a.btn { color: var(--navy); }
+
+/* Article subheads, inline product callout, and source lists */
+.fn-article h3 { font-size: clamp(22px, 2.6vw, 26px); color: var(--navy); margin: 28px 0 10px; }
+.fn-product { display: grid; grid-template-columns: 150px 1fr; gap: 24px; align-items: start; margin: 34px 0; padding: 24px; background: #FBF7EF; border-top: 3px solid var(--gold); box-shadow: 0 24px 40px -28px rgba(40,30,15,.7), 0 1px 3px rgba(40,30,15,.1); }
+.fn-product img { width: 100%; height: auto; box-shadow: 0 14px 24px -12px rgba(0,0,0,.5); }
+.fn-product p { font-size: 17px !important; margin: 0 0 12px; }
+.fn-product .fn-product-eyebrow { font-size: 13px !important; font-weight: 700; letter-spacing: .06em; color: var(--teal); }
+.fn-product-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 6px 0 0 !important; }
+.fn-product-actions a.btn { color: var(--cream); text-decoration: none; }
+.fn-sources { margin: 44px 0 0; padding-top: 18px; border-top: 1px solid var(--rule); }
+.fn-sources h2 { font-size: 24px; margin: 0 0 10px; }
+.fn-sources li, .fn-sources p { font-size: 15px !important; color: #4A4F63; }
+@media (max-width: 560px) { .fn-product { grid-template-columns: 1fr; } .fn-product img { max-width: 160px; } }
